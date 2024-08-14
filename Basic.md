@@ -1,0 +1,1 @@
+Basic Cells that the user uses a lot. ![Pushable Icon](https://i.ibb.co/Q999qQ6/cxmax-push.png)
