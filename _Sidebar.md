@@ -1,1 +1,1 @@
-test
+Please do not vandalize this wiki.
